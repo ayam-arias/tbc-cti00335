@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usa este material, cítelo con estos datos."
+type: software
+title: "Procesamiento GNSS en Trimble Business Center"
+date-released: "2026-10-30"
+abstract: "Material docente interactivo para procesar observaciones GNSS estáticas en Trimble Business Center, con guía paso a paso y calculadoras."
+authors:
+  - given-names: "Ian"
+    family-names: "Arias-Carrasco"
+    orcid: "https://orcid.org/0009-0000-6518-7572"
+    affiliation: "Instituto Profesional Santo Tomás"
+repository-code: "https://github.com/ayam-arias/tbc-cti00335"
+url: "https://ayam-arias.github.io/tbc-cti00335/"
+keywords:
+  - "GNSS"
+  - "Trimble Business Center"
+  - "posproceso"
+  - "geodesia"
+  - "educación"

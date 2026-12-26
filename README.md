@@ -31,3 +31,9 @@ Los datos de observación (`Practica_S5_TBC.zip`, ≈ 115 MB) se descargan desde
 **Docente:** Ian Arias Carrasco · [iarias4@santotomas.cl](mailto:iarias4@santotomas.cl) · [LinkedIn](https://www.linkedin.com/in/ian-arias/) · [GitHub](https://github.com/ayam-arias)
 
 Material relacionado: [GNSS, datum y proyecciones](https://ayam-arias.github.io/gnss-cti00335/).
+
+## Cómo citar
+
+Arias-Carrasco, I. (2026). *Procesamiento GNSS en Trimble Business Center* [Software]. GitHub. https://github.com/ayam-arias/tbc-cti00335
+
+GitHub también entrega la cita en APA y BibTeX con el botón "Cite this repository".
